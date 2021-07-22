@@ -95,5 +95,22 @@ AEHR
 
 8. Please save the batch you used in the same folder you saved the data. 
 
-Visualizing the brains
-1. /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/
+Data visualization and figure creation through conn
+
+We will be using "conn_display" to visualize and create our figures. These commands will be run on the matlab terminal. 
+
+1. In the matlab terminal, type:
+
+``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Pre_main_effect_N21/<foldername>/SPM.mat``
+
+``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Post_main_effect_N19/<foldername>/SPM.mat``
+
+This will open a pop-up window. 
+
+2. In the top center of the window, there is a dropdown menu that says "standard settings for cluster...". Click on that and select the option that says "user defined (advanced Family-Wise Error control settings)". Type 0.001 for the cluster and voxel threshold settings. p correction for voxel should be "p-FDR corrected". p correction for cluster should be "cluster size p-FDR corrected".
+
+3. Under "Display&Print", click on the button on the top left (Surface Display).
+
+
+
+/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/
