@@ -30,8 +30,57 @@ Starting the Analysis on SPM
 5. Under, "Scans" on the Factorial design specification, select con_000X.nii file for each participant. Below are the different factors and their corresponding con images.
 
 con_0001.nii = negative
+
 con_0002.nii = zero
+
 con_0003.nii = positive
+
 con_0004.nii = valence-nonvalence
+
 con_0005.nii = nonvalence-valence
 
+Please make sure you use the following participant order:
+
+FKEE
+
+JSCH
+
+LGEN
+
+GHER
+
+LDIR
+
+JPRE
+
+CWEI
+
+MBLO
+
+EROS
+
+TCIE
+
+GCAS
+
+DFAI
+
+JKAY
+
+DCAT
+
+LOLE
+
+SCAE
+
+EHER
+
+LJAC
+
+ASHA
+
+GSHA
+
+AEHR
+
+*If there are any participants missing (this will most likely be true for the post intervention condition), just skip that participant and move on to the next. Also please note that the sub-0XX numbers will not match pre and post, but the subject code FLASX should match.* 
