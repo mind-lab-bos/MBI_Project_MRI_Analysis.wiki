@@ -84,3 +84,5 @@ GSHA
 AEHR
 
 *If there are any participants missing (this will most likely be true for the post intervention condition), just skip that participant and move on to the next. Also please note that the sub-0XX numbers will not match pre and post, but the subject code FLASX should match.* 
+
+6. After con files have been selected (there should be 21 for pre and 19 for post (as of August 2021)), go to the last page on the batch editor "Contrast manager", change the name to whichever contrast you are running. So if you are running pre-intervention negative data (con_0001.nii), you would type "Negative Pre-Intervention" under "Name".
