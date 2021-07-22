@@ -6,9 +6,13 @@ Setting Up
 
 2. Open the Matlab interactive app on discovery.
 
-3. Add and Save spm12 path.
+3. Add and Save spm12 and conn path.
 
 ``addpath /work/mindlab/Matlab_Programs/spm12``
+
+``savepath()``
+
+``addpath /work/mindlab/Matlab_Programs/conn``
 
 ``savepath()``
 
@@ -89,6 +93,7 @@ AEHR
 
 7. When all of these steps are completed, press the green run button at the top of the batch. 
 
-8. Please save the batch you used in the same folder you saved the data to. 
+8. Please save the batch you used in the same folder you saved the data. 
 
 Visualizing the brains
+1. /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/
