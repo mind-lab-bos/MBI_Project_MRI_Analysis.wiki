@@ -18,11 +18,20 @@ Setting Up
 
 Starting the Analysis on SPM
 1. On the SPM Gui on Matlab, click the button that says "Specify 2nd level"
+
 2. In the batch, click the "file" tab and select the "load batch" option
+
 3. Load the batch titled "2ndlevel_batch_template.mat" from ``/scratch/<yourusername>/mci_spm_mid/``
+
 4. On the first page of the batch template (Factorial design specification), set the output directory (just labeled as "Directory" on the batch. The path will be:
 ``/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Pre_main_effect_N21/<foldername>``
 ``/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Post_main_effect_N19/<foldername>``
+
 5. Under, "Scans" on the Factorial design specification, select con_000X.nii file for each participant. Below are the different factors and their corresponding con images.
 
+con_0001.nii = negative
+con_0002.nii = zero
+con_0003.nii = positive
+con_0004.nii = valence-nonvalence
+con_0005.nii = nonvalence-valence
 
