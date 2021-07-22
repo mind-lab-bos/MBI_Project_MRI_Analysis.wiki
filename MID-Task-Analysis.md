@@ -2,7 +2,7 @@ MID Task Analysis
 Setting Up
 1. Copy the MID data to your workspace
 
-``cp –R /work/mindlab/Projects/mci/mci_spm_mid/ /home/<yourusername>``
+``cp –R /work/mindlab/Projects/mci/mci_spm_mid/ /scratch/<yourusername>``
 
 2. Open the Matlab interactive app on discovery.
 
