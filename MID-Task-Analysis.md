@@ -1,6 +1,6 @@
 MID Task Analysis
 Setting Up
-1. Copy the MID data to your workspace
+1. Copy the MID data to your scratch workspace
 
 ``cp –R /work/mindlab/Projects/mci/mci_spm_mid/ /scratch/<yourusername>``
 
@@ -120,3 +120,6 @@ Effects > white background
 5. Save the figures to ``/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/`` by selecting
 
 Print > 4-view row
+
+
+Lastly, please copy the data back to your /home/<yourusername> workspace. 
