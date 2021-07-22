@@ -111,6 +111,12 @@ This will open a pop-up window.
 
 3. Under "Display&Print", click on the button on the top left (Surface Display).
 
+4. Select the following options from the dropdown menus: 
 
+Surfaces > Brain surface > Inflated WM
 
-/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/
+Effects > white background
+
+5. Save the figures to ``/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Figures/`` by selecting
+
+Print > 4-view row
