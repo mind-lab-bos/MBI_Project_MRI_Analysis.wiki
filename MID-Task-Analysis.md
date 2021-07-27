@@ -4,6 +4,8 @@ Setting Up
 
 ``cp –R /work/mindlab/Projects/mci/mci_spm_mid/ /scratch/<yourusername>``
 
+``chmod -R 770 /scratch/<yourusername>``
+
 2. Open the Matlab interactive app on discovery.
 
 3. Add and Save spm12 and conn path.
