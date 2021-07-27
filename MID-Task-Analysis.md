@@ -123,5 +123,6 @@ Effects > white background
 
 Print > 4-view row
 
+6. Lastly, use rsync to get the data back into the /work/mindlab space.
 
-Lastly, please copy the data back to your /home/<yourusername> workspace. 
+``rsync -rltpDvu /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/<folder> /work/mindlab/Projects/mci/mci_spm_mid/2ndlevel/n=21``
