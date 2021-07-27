@@ -130,4 +130,5 @@ Print > 4-view row
 
 6. Lastly, use rsync to get the data back into the /work/mindlab space.
 
-``rsync -rltpDvu /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/<folder> /work/mindlab/Projects/mci/mci_spm_mid/2ndlevel/n=21``
+``chmod -R 770 /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21``
+``rsync -rltpDvu /scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21 /work/mindlab/Projects/mci/mci_spm_mid/2ndlevel/``
