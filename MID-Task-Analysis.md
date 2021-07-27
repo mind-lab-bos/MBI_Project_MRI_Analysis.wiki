@@ -108,9 +108,9 @@ We will be using "conn_display" to visualize and create our figures. These comma
 
 1. In the matlab terminal, type:
 
-``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Pre_main_effect_N19/<foldername>/SPM.mat``
+``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Pre_main_effect_N19/<foldername>/SPM.mat')``
 
-``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Post_main_effect_N17/<foldername>/SPM.mat``
+``conn_display('/scratch/<yourusername>/mci_spm_mid/2ndlevel/n=21/Post_main_effect_N17/<foldername>/SPM.mat')``
 
 This will open a pop-up window. 
 
