@@ -20,7 +20,10 @@ Setting Up
 
 ``spm fmri``
 
-Starting the Analysis on SPM
+
+
+SPM Analysis for One Samples T-tests
+
 1. On the SPM Gui on Matlab, click the button that says "Specify 2nd level"
 
 2. In the batch, click the "file" tab and select the "load batch" option
