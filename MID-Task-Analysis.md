@@ -114,7 +114,7 @@ We will be using "conn_display" to visualize and create our figures. These comma
 
 This will open a pop-up window. 
 
-2. In the top center of the window, there is a dropdown menu that says "standard settings for cluster...". Click on that and select the option that says "user defined (advanced Family-Wise Error control settings)". Type 0.001 for the cluster and voxel threshold settings. p correction for voxel should be "p-FDR corrected". p correction for cluster should be "cluster size p-FDR corrected".
+2. In the top center of the window, there is a dropdown menu that says "standard settings for cluster...". Click on that and select the option that says "user defined (advanced Family-Wise Error control settings)". Type 0.05 for the cluster and voxel threshold settings. p correction for voxel should be "p-FDR corrected". p correction for cluster should be "cluster size p-FDR corrected".
 
 3. Under "Display&Print", click on the button on the top left (Surface Display).
 
