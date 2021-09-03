@@ -1,4 +1,4 @@
-1. Install miniconda using these instruction. You should only need to follow steps 1-9. Make sure you are in your /home/<yourusername> folder to run this. https://rc-docs.northeastern.edu/en/latest/software/conda.html#working-with-a-miniconda-environment
+1. Install miniconda using these instruction. You should only need to follow steps 1-9. Make sure you are in your /home/<yourusername>/ folder to run this. https://rc-docs.northeastern.edu/en/latest/software/conda.html#working-with-a-miniconda-environment
 
 2. Run the following commands in terminal (after completing step 1). This adds channels to conda
 
