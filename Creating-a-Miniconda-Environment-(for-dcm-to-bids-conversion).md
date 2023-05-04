@@ -4,7 +4,7 @@ The following instructions are to be able to run the makebids_withfacenam_discov
 
 2. Install miniconda using [these instructions](https://rc-docs.northeastern.edu/en/latest/software/conda.html#creating-a-conda-virtual-environment-with-anaconda). You should only need to follow steps 1-6 for now. 
 
-3. Run the following commands in terminal one at a time (after completing step 1). This adds channels to conda.
+3. Run the following commands in terminal one at a time (after completing step 2). This adds channels to conda.
 
 ``conda config --add channels conda-forge``
 
