@@ -1,6 +1,6 @@
 The following instructions are to be able to run the makebids_withfacenam_discovery.sh script. These steps only need to be completed once.
 
-1. **Make sure you are in your home directory on Discovery.** You can do that by clicking on "Change directory" on OpenOnDemand and type /home/yourusername before clicking on "Open in Terminal" or type the `cd /home/<yourusername>` command in Terminal.
+1. **Make sure you are in your home directory on Discovery.** You can do that by clicking on "Change directory" on OpenOnDemand and type "/home/<yourusername>" before clicking on "Open in Terminal" or by typing the `cd /home/<yourusername>` command in Terminal.
 
 2. Install miniconda using [these instruction](https://rc-docs.northeastern.edu/en/latest/software/conda.html#creating-a-conda-virtual-environment-with-anaconda). You should only need to follow steps 1-6 for now. 
 
