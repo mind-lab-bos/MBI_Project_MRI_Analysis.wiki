@@ -1,0 +1,58 @@
+If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bids steps instead of the previous page! 
+
+### Dicom to Bids on Discovery 
+
+**1. Check all the files in the folder you just synced to your scratch, according to the following:**
+
+  - The folder name should be consistent with this format **Mcimbi_240410Bfit1** (Capitalize the first letter of the subject's abbreviation and lowercase the other letters)
+
+  - Check `anat` file.
+    - Delete all files containing `anat` **EXCEPT** the following:``anatT1w_acqmprageNav4e_RMS_XX``
+
+    - There will be 2 ``anatT1w_acqmprageNav4e_RMS_XX`` left. Delete the ``anatT1w_acqmprageNav4e_RMS_XX``that has the last 2 digits lower than the other one.
+
+  - Check `fmap` file. 
+
+    - It should have 6 fmap files containing `fmap`: 
+
+      - 2 fmap_run01: fmap_run01_dirAP, fmap_run01_dirPA,
+
+      - 2 fmap_run02: fmap_run02_dirAP, fmap_run02_dirPA,
+
+      - 2 fmap_run03: fmap_run03_dirAP, fmap_run03_dirPA.
+
+    - If the number of `fmap` files exceeds 6, you should delete the duplicates, the principle of deleting:
+
+      - The digits at the end of each filename indicate the sequence of scan for each file,
+
+      - `fmap_run01_dirAP` and `fmap_run01_dirPA` should be before `func_taskrest_run01_dirPA_SBRef` (one correct example: `fmap_run01_dirAP_5`, `fmap_run01_dirPA_6`, `func_taskrest_run01_dirPA_SBRef_7`); 
+
+      - `fmap_run02_dirAP` and `fmap_run02_dirPA` should be before `func_taskfacename_run01_dirPA_SBRef`;  
+
+      - `fmap_run03_dirAP` and `fmap_run03_dirPA` should be before `dwi_acqcmrr64dir2X2X2_SBRef`. 
+
+    - Then you can decide which duplicates should be deleted according to their sequence number.
+
+  - Check `func` file. Make sure there is no duplicate `func` file. If files have filenames that are only different from the sequence number (digits at the end of the filename), it means duplicates. Remain the file with bigger sequence number and delete other duplicates.
+
+**2. Run dcm2bids.**
+
+  - Find file /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh, change line 29 to your folder path with the dicom file, then save. 
+
+  - Open a terminal on discovery and run the following:
+
+      `sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh`
+
+**3. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`**
+
+    srun --partition=short --nodes=1 --cpus-per-task=1 --pty /bin/bash
+
+    Python update_intendedfor.py
+
+  - Check the json file after running it. Make sure the end of all json file don't contain `bids:sub-xxxxx/`as prefix, here is an example of the revised version : `"IntendedFor": "ses-1/func/sub-240410Bfit_ses-1_task-rest_bold.nii.gz"`
+
+  - Exit the compute node using `exit`
+
+### Run fmriprep
+
+    sbatch /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/fmriprep_run_singlesub.sh
