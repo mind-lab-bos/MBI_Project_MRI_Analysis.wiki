@@ -49,7 +49,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
     srun --partition=short --nodes=1 --cpus-per-task=1 --pty /bin/bash
 
-    Python update_intendedfor.py
+    python update_intendedfor.py
 
   - Check the json file after running it. Make sure the end of all json file don't contain `bids:sub-xxxxx/`as prefix, here is an example of the revised version : `"IntendedFor": "ses-1/func/sub-240410Bfit_ses-1_task-rest_bold.nii.gz"`
 
