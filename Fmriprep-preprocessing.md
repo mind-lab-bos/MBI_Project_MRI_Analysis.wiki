@@ -55,4 +55,6 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 ### Run fmriprep
 
-    sbatch /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/fmriprep_run_singlesub.sh
+  - Revise file path when essential
+
+    `sbatch /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/fmriprep_run_singlesub.sh`
