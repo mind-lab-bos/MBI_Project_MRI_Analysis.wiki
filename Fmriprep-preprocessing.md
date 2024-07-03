@@ -13,7 +13,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
   - Check `fmap` file. 
 
-    - It should have 6 fmap files containing `fmap`: 
+    - It should have 6 fmap files containing `fmap` in their filenames: 
 
       - 2 fmap_run01: fmap_run01_dirAP, fmap_run01_dirPA,
 
