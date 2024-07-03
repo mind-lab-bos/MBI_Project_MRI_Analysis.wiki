@@ -9,7 +9,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
   - Check `anat` file.
     - Delete all files containing `anat` **EXCEPT** the following:``anatT1w_acqmprageNav4e_RMS_XX``
 
-    - There will be 2 ``anatT1w_acqmprageNav4e_RMS_XX`` left. Delete the ``anatT1w_acqmprageNav4e_RMS_XX``that has the last 2 digits lower than the other one.
+    - There will be 2 ``anatT1w_acqmprageNav4e_RMS_XX`` left. Delete the ``anatT1w_acqmprageNav4e_RMS_XX``that has the last 2 digits greater than the other one.
 
   - Check `fmap` file. 
 
@@ -33,7 +33,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
     - Then you can decide which duplicates should be deleted according to their sequence number.
 
-  - Check `func` file. Make sure there is no duplicate `func` file. If files have filenames that are only different from the sequence number (digits at the end of the filename), it means duplicates. Remain the file with bigger sequence number and delete other duplicates.
+  - Check `func` file. Make sure there is no duplicate `func` file. If files have filenames that are only different from the sequence number (digits at the end of the filename), it means duplicates. Remain the file with a greater sequence number and delete other duplicates.
 
 **2. Run dcm2bids.**
 
