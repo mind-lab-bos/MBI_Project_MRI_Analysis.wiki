@@ -37,7 +37,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 **2. Run dcm2bids.**
 
-  - Find file /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh, change line 29 to your folder path with the dicom file, then save. 
+  - Find file `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh`, change line 29 to your folder path with the dicom file, then save. 
 
   - Open a terminal on discovery and run the following:
 
