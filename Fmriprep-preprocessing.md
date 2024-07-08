@@ -1,6 +1,6 @@
 If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bids steps instead of the previous page! 
 
-### Dicom to Bids on Discovery (for single subject)
+### Dicom to Bids on Discovery VERSION 1 (for single subject)
 
 **1. Check all the files in the folder you just synced to your scratch, according to the following:**
 
@@ -62,8 +62,34 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
   - Revise file path in line 17 when essential
 
 
-### Dicom to Bids on Discovery (run multiple subjects at a time)
+### Dicom to Bids on Discovery VERSION 2 (run multiple subjects at a time)
 
-**1. run `clean_anat.py` to remove duplicate `anat` file.**
+**1. run `check_fmap.py` to find which subjects have duplicate `fmap` files, and delete duplicates manually according to the outputs/log file.**
+
+    srun --pty /bin/bash
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_fmap.py
+
+**2. run `clean_anat.py` to remove duplicate `anat` files.**
+
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/clean_anat.py
+
+**3. run `check_restfunc.py`, `check_facenamefunc.py`, `check_musbidfunc.py`, and delete duplicates manually according to the outputs/log file.**
+
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_restfunc.py
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
+
+**4. change wang.jinyu2 in line 29 of /work/mindlab/NUBIC/THAMP_Study/BIDS/dcm2bids_slurm.sh to your own username, then run the following and wait until it completed:**
+
+    sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
+
+**5. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`:**
+
+    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
+
+**6. run fmriprep:**
+
+    sbatch /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/fmriprep_run_parallel.sh
+
 
   
