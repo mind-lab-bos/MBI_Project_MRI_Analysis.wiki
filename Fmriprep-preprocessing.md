@@ -1,6 +1,6 @@
 If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bids steps instead of the previous page! 
 
-### Dicom to Bids on Discovery 
+### Dicom to Bids on Discovery (for single subject)
 
 **1. Check all the files in the folder you just synced to your scratch, according to the following:**
 
@@ -62,3 +62,8 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
   - Revise file path in line 17 when essential
 
 
+### Dicom to Bids on Discovery (run multiple subjects at a time)
+
+**1. run `clean_anat.py` to remove duplicate `anat` file.**
+
+  
