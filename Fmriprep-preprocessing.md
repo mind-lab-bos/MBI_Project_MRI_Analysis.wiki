@@ -66,7 +66,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 ### Dicom to Bids on Discovery VERSION 2 (run multiple subjects at a time)
 
-**1. Check folder name. The folder name should be consistent with this format **Mcimbi_240410Bfit1** (Capitalize the first letter of the subject's abbreviation and lowercase the other letters)
+**1. Check folder name. The folder name should be consistent with this format **Mcimbi_240410Bfit1** (Capitalize the first letter of the subject's abbreviation and lowercase the other letters)**
 
 **2. run `check_fmap.py` to find which subjects have duplicate `fmap` files, and delete duplicates manually according to the outputs/log file. (revise line 30 in `check_fmap.py`)**
 
