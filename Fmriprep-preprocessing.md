@@ -66,31 +66,33 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 ### Dicom to Bids on Discovery VERSION 2 (run multiple subjects at a time)
 
-**1. run `check_fmap.py` to find which subjects have duplicate `fmap` files, and delete duplicates manually according to the outputs/log file. (revise line 30 in `check_fmap.py`)**
+**1. Check folder name. The folder name should be consistent with this format **Mcimbi_240410Bfit1** (Capitalize the first letter of the subject's abbreviation and lowercase the other letters)
+
+**2. run `check_fmap.py` to find which subjects have duplicate `fmap` files, and delete duplicates manually according to the outputs/log file. (revise line 30 in `check_fmap.py`)**
 
     srun --pty /bin/bash
     module load anaconda3/2022.05
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_fmap.py
 
-**2. run `clean_anat.py` to remove duplicate `anat` files (revise line 6 and line 8 in `clean_anat.py`).**
+**3. run `clean_anat.py` to remove duplicate `anat` files (revise line 6 and line 8 in `clean_anat.py`).**
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/clean_anat.py
 
-**3. run `check_restfunc.py`, `check_facenamefunc.py`, `check_musbidfunc.py`, and delete duplicates manually according to the outputs/log file. (revise line 30 in all three file in the following)**
+**4. run `check_restfunc.py`, `check_facenamefunc.py`, `check_musbidfunc.py`, and delete duplicates manually according to the outputs/log file. (revise line 30 in all three file in the following)**
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_restfunc.py
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
 
-**4. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username (revise line 5, array = number of participants you want to run at a time - 1), then run the following and wait until it completed:**
+**5. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username (revise line 5, array = number of participants you want to run at a time - 1), then run the following and wait until it completed:**
 
     sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
 
-**5. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`:**
+**6. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`:**
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
 
-**6. run fmriprep (revise line 9, array = number of participants you want to run at a time - 1):**
+**7. run fmriprep (revise line 9, array = number of participants you want to run at a time - 1):**
 
     cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
     sbatch fmriprep_run_parallel.sh
