@@ -84,7 +84,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
 
-**5. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username (revise line 5, array = number of participants you want to run at a time - 1), then run the following and wait until it completed:**
+**5. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username (revise line 5, array=0-<number of participants you want to run at a time - 1>), then run the following and wait until it completed:**
 
     sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
 
@@ -92,7 +92,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
 
-**7. run fmriprep (revise line 9, array = number of participants you want to run at a time - 1):**
+**7. run fmriprep (revise line 9, array=0-<number of participants you want to run at a time - 1>):**
 
     cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
     sbatch fmriprep_run_parallel.sh
