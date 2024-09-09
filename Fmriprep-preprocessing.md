@@ -87,6 +87,8 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
 
+Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/delete_revise_log.txt`
+
 **6. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username; revise line 5, array=0-<number of participants you want to run at a time - 1>; then run the following and wait until it completed:**
 
     sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
