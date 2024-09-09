@@ -88,6 +88,8 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
     sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
 
+  - Add information about the participant's ID, sex, age, and group (control, MCI, AD, etc.) to the `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/participant.tsv` (enter sub-000 for `previous_label` column, Type `Tab` to create space between columns, **DO NOT** type `space`).
+
 **6. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`:**
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
