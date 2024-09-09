@@ -68,7 +68,7 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 **1. Check folder name. The folder name should be consistent with this format `Mcimbi_240410Bfit1` (Capitalize the first letter of the subject's abbreviation and lowercase the other letters)**
 
-**2. Create a job on Discovery and activate conda environment
+**2. Create a job on Discovery and activate conda environment**
 
     srun --pty /bin/bash
     module load anaconda3/2022.05
