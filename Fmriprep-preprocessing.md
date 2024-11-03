@@ -99,17 +99,18 @@ Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Pr
 
     python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
 
-**8. run fmriprep (revise line 9, `array=0-<number of participants you want to run at a time - 1>`, if run 1 participant only, set `array=0`):**
+**8. run fmriprep (revise line 9, `array=0-<number of participants you want to run at a time - 1>`, if run one participant only, set `array=0`):**
 
   - For pre-intervention data (subject ID ends with 1), run
     
-    cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
+cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
     sbatch fmriprep_run_parallel_pre.sh
 
   - For post-intervention data (subject ID ends with 3), run
-
+    ```
     cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
     sbatch fmriprep_run_parallel_post.sh
+    ```
 
 **Note.** Do not run `fmriprep_run_parallel_pre.sh` and `fmriprep_run_parallel_post.sh` on one person at the same time, this will cause error!
 
