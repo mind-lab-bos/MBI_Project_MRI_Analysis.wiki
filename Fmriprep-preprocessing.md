@@ -75,17 +75,17 @@ If you plan to use fmriprep to preprocess MRI data, do the following Dicom to Bi
 
 **3. run `check_fmap.py` to find which subjects have duplicate `fmap` files, and delete duplicates manually according to the outputs/log file. (revise lines 4 and 30 in `check_fmap.py` to match your own directory)**
 
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_fmap.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_fmap.py
 
 **4. run `clean_anat.py` to remove duplicate `anat` files (revise line 6 and line 8 in `clean_anat.py` to match your own directory).**
 
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/clean_anat.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/clean_anat.py
 
 **5. run `check_restfunc.py`, `check_facenamefunc.py`, `check_musbidfunc.py`, and delete duplicates manually according to the outputs/log file. (revise lines 4 and 30 in all three file in the following)**
 
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_restfunc.py
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_restfunc.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_facenamefunc.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/check_musbidfunc.py
 
 Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/delete_revise_log.txt`
 
@@ -97,7 +97,7 @@ Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Pr
 
 **7. Run script `update_intendedfor.py` to clean `bids:sub-xxxxx/`:**
 
-    python /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
+    python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
 
 **8. run fmriprep (revise line 9, `array=0-<number of participants you want to run at a time - 1>`, if run one participant only, set `array=0`):**
 
