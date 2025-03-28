@@ -114,5 +114,4 @@ sbatch fmriprep_run_parallel_post.sh
 
 **Note.** Do not run `fmriprep_run_parallel_pre.sh` and `fmriprep_run_parallel_post.sh` on one person at the same time, this will cause error!
 
-
-  
+You may reference [this video](https://www.youtube.com/watch?v=fQHEKSzFKDc&list=PLIQIswOrUH6_szyxn9Fy-2cxd3vjlklde&index=3) to check if the output looks correct!
