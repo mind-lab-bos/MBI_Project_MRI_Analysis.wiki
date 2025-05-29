@@ -12,7 +12,7 @@ Type the following lines of code in command window:
 
 The fish will pop up. That's MarsBaR.
 
-1. First we need to convert those .nii files into .mat files for MarsBaR to read. We can do so by running this script `/work/mindlab/ROIs/ROI_nii2mat.m` or manually by following these steps:
+1. First we need to convert those .nii files into .mat files for MarsBaR to read (Eva has done this for all CONN atlases and saved the mat files in the `/work/mindlab/ROIs/CONN_Atlas/Atlas/mat/` folder). We can do so by running this script `/work/mindlab/ROIs/ROI_nii2mat.m` or manually by following these steps:
 
 ROI Definition -> Build
 
@@ -24,7 +24,7 @@ Maintain as binary image -> No
 Apply function to image -> No
 Description & Label for ROI: no need to change, just press enter
 
-Select a folder to save the new .mat file （Eva has done this for all CONN atlases and saved the mat files in the `/work/mindlab/ROIs/CONN_Atlas/Atlas/mat/` folder)
+Select a folder to save the new .mat file 
 
 Do this for other ROIs you'd like to import.
 
