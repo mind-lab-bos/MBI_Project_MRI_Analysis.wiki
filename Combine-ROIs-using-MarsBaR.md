@@ -24,7 +24,7 @@ Maintain as binary image -> No
 Apply function to image -> No
 Description & Label for ROI: no need to change, just press enter
 
-Select a folder to save the new .mat file
+Select a folder to save the new .mat file （Eva has done this for all CONN atlases and saved the mat files in the `/work/mindlab/ROIs/CONN_Atlas/Atlas/mat/` folder)
 
 Do this for other ROIs you'd like to import.
 
