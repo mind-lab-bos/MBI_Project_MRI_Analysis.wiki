@@ -47,3 +47,6 @@ Export ROI(s) to:... -> image
 Choose "Base space for ROIs"
 
 Select a folder to save the new .nii file. Now this new ROI is ready to be imported into CONN.
+
+**Script that converts ROI files from .nii to .mat** 
+/work/mindlab/ROIs/ROI_nii2mat.m
