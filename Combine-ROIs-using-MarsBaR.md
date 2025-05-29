@@ -12,7 +12,7 @@ Type the following lines of code in command window:
 
 The fish will pop up. That's MarsBaR.
 
-1. First we need to convert those .nii files into .mat files for MarsBaR to read. We can do so by running this script `**/work/mindlab/ROIs/ROI_nii2mat.m**` or manually by following these steps:
+1. First we need to convert those .nii files into .mat files for MarsBaR to read. We can do so by running this script `/work/mindlab/ROIs/ROI_nii2mat.m` or manually by following these steps:
 
 ROI Definition -> Build
 
