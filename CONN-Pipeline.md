@@ -89,7 +89,7 @@ Create a list of subs, labelled with CONN subject number, for your own reference
     * _musbid_wcompcor.tsv”
     * _musbid_ccompcor.tsv”
 
-* Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn”
+* Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn” (this is because fmriprep scrubbing threshold was too stringent and we end up scrubbing out too many scans; so we recompute using conn's scrubbing threshold)
 
 * Delete everything else but reaglignment, QC_c_comp_cor, QC_w_comp_cor, and scrubbing_conn
 
@@ -123,16 +123,17 @@ The Confounds window includes all the noise covariates you will regress out duri
 * Keep “realignment” and “scrubbing_conn”
 * Unselect “White Matter” and “CSF” 
 * Select QC_w_comp_cor, QC_c_comp_cor
-* Select all the conditions of interest (e.g., Effect of bp_pre)
+* Select all the conditions of interest (e.g., Effect of bp_pre; do not select conditions you're not comparing in this analysis)
 * Select session constant (“Effect of pre” and “Effect of post”)
-* If you are interested in comparing across stimulus type, select those conditions only (both pre and post), do not select liking and familiarity conditions
-* Highlight all the condition & session effects, click on “add 1st order derivatives” and change it to “no temporal expansion”
-* Highlight QC_w/c_comp_cor, under “Confound dimensions”, replace Inf with however many PCs you wish to include (5?)
-* under Band-pass filter (Hz):
-    * change bandpass filter to [0.008 Inf]
-    * change from After regression (RegBP) to Simultaneous (simult) (b/c fmriprep cov are already bandpass filtered)
+* Highlight all the condition & session effects, click on “add 1st order derivatives” and change it to “no temporal expansion” (this is because our protocol uses block design so each condition/trial lasts quite long)
+* Highlight QC_w/c_comp_cor, under “Confound dimensions”, replace Inf with however many PCs you wish to include (rule of thumb is 5 but you can customize based on your own needs)
+* Under Band-pass filter (Hz):
+    * change bandpass filter to [0.008 Inf] (we only need high-pass filter (lower bound) for task-based fMRI; we need both lower and upper bounds for resting)
+    * change "After regression (RegBP)" into "Simultaneous (simult)" (so that we bandpass filter while regressing out covariates, rather than after, b/c fmriprep covariates are already bandpass filtered)
     * select no linear detrending
-* Look at distribution on the right, see if the greenish yellow curve is normally distributed and centered around 0
+* Look at distribution on the right, see if the greenish yellow curve is normally distributed and centered around 0 (if you are only interested in comparing across conditions rather than the absolute correlation values, it's OK if it's not centered around 0; we had trouble centering it around 0 using fmriprep output, but it's all good with conn output - we don't yet know why)
+* Regressors you include during denoising are subject to change according to your needs, but whatever you decide, it should be well-documented and justifiable
+* CONN default: realignment (12P including 1st-order derivates), WM (5P including global signal + 4PCs), CSF (5P including global signal + 4PCs), scrubbing (varied across participants), session effect (2P including 1st-order derivate), task effect (2P including 1st-order derivate)
 
 # How to add more subjects to an existing CONN project 
 (Do this only after the new subject has finished post-test)
