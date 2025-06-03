@@ -73,7 +73,7 @@ Create a list of subs, labelled with CONN subject number, for your own reference
 
 * To import your own ROIs in addition to the CONN default atlases:
     * Click on “+” on the bottom left, search for your own ROI file in the rightmost window and import your newly created ROI .nii files
-leave “mask with grey matter” unchecked (since not all ROIs you imported would overlap with CONN’s GM mask - if not, conn would remove signals in those regions that do not overlap, e.g. subcortical ROIs)
+    * Leave “mask with grey matter” unchecked (since not all ROIs you imported would overlap with CONN’s GM mask - if not, conn would remove signals in those regions that do not overlap, e.g. subcortical ROIs)
 
 #### Conditions
 * Highlight and delete all preexisting conditions
