@@ -134,7 +134,7 @@ The Confounds window includes all the noise covariates you will regress out duri
     * select no linear detrending
 * Look at distribution on the right, see if the greenish yellow curve is normally distributed and centered around 0
 
-# How to add more subjects to the existing CONN project 
+# How to add more subjects to an existing CONN project 
 (Do this only after the new subject has finished post-test)
 
 ## Preparing musbid files (same as above)
@@ -142,9 +142,9 @@ The Confounds window includes all the noise covariates you will regress out duri
 ## Open a new MATLAB session on Discovery (same as above)
 
 ## Preparing 1st-level covariates files
-Open /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn/sep_1stlevelcov_musbid.m on MATLAB
-Edit the subList variable to include only the newly added subs; comment out the original subList line of code and uncomment the new subList line (to avoid recomputing for existing subs)
-Run the script; if no error, you should be able to find “sub-*_musbid_realignment.tsv”, “sub-*_musbid_QCtimeseries.tsv”, “sub-*_musbid_wcompcor.tsv”, and “sub-*_musbid_ccompcor.tsv” in each new subject’s func folder
+* Open /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn/sep_1stlevelcov_musbid.m on MATLAB
+* Edit the subList variable to include only the newly added subs; comment out the original subList line of code and uncomment the new subList line (to avoid recomputing for existing subs)
+* Run the script; if no error, you should be able to find “sub-\*_musbid_realignment.tsv”, “sub-\*_musbid_QCtimeseries.tsv”, “sub-\*_musbid_wcompcor.tsv”, and “sub-\*_musbid_ccompcor.tsv” in each new subject’s func folder
 
 ## Open an existing project in CONN
 
@@ -153,64 +153,65 @@ Open /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn/conn_*.mat (project f
 *Again, good practice: save after every step*
 
 ### Setup
-Tools —> Convert / Import —> from fMRIPrep dataset -> navigate to 
-—> Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/pre folder in the rightmost window 
-—> Select the new subs you want to add in the leftmost window 
-—> Select “ses-1_task_musbid” in the middle window
-—> Select “import selected files” on the bottom rather than the default (copy to DERIVATIVES folder and import)
-—> Click “Import” 
+* Tools —> Convert / Import —> from fMRIPrep dataset -> navigate to 
+* Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/pre folder in the rightmost window 
+* Select the new subs you want to add in the leftmost window 
+* Select “ses-1_task_musbid” in the middle window
+* Select “import selected files” on the bottom rather than the default (copy to DERIVATIVES folder and import)
+* Click “Import” 
 
 The number of subject should automatically increase
 
 Session 1 structural, functional, ROI, and 1st-level covariates files should have already been imported. Manually import session 2 files.
-—> Select your newly added subjects in the leftmost window (ctrl/shift to multi-select)
-—> Select “session 2” in the middle window
-—> Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/post folder in the rightmost window
-—> In “files” underneath, paste the part of the file name that is consistent across subs, click “Find”, scroll down, select all files (using ctrl/shift)
-—> Click “Import”
+* Select your newly added subjects in the leftmost window (ctrl/shift to multi-select)
+* Select “session 2” in the middle window
+* Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/post folder in the rightmost window
+* In “files” underneath, paste the part of the file name that is consistent across subs, click “Find”, scroll down, select all files (using ctrl/shift)
+* Click “Import”
 
 Add the new subs to your subject list, in the same order as in CONN
 
-Basic
+#### Basic
 should also be automatically set
 
-Structural —> import session 2 scans by searching for “_ses-3_space-MNI152NLin2009cAsym_desc-preproc_T1w.nii.gz”
-Functional —> import session 2 scans by searching for “_ses-3_task-musbid_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz”
+#### Structural 
+* Import session 2 scans by searching for “_ses-3_space-MNI152NLin2009cAsym_desc-preproc_T1w.nii.gz”
 
-ROI —> import Grey Matter, White Matter, CSF by searching for the following respectively
-_ses-3_space-MNI152NLin2009cAsym_label-GM_probseg.nii.gz
-_ses-3_space-MNI152NLin2009cAsym_label-WM_probseg.nii.gz
-_ses-3_space-MNI152NLin2009cAsym_label-CSF_probseg.nii.gz
+#### Functional 
+* Import session 2 scans by searching for “_ses-3_task-musbid_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz”
 
-Conditions
-Condition tools —> Import condition info from text file(s) —> CONN-legacy (single .txt or .csv file) —> select the *pre.csv file for session 1 and *post.csv for session 2
+#### ROI 
+* Import Grey Matter, White Matter, CSF by searching for the following respectively
+    * _ses-3_space-MNI152NLin2009cAsym_label-GM_probseg.nii.gz
+    * _ses-3_space-MNI152NLin2009cAsym_label-WM_probseg.nii.gz
+    * _ses-3_space-MNI152NLin2009cAsym_label-CSF_probseg.nii.gz
 
-Covariates (1st-level)
-Import realignment, QC_timeseries, QC_w_comp_cor, and QC_c_comp_cor by highlighting the corresponding var on the left and searching for the following on the right:
-_musbid_realignment.tsv
-_musbid_QCtimeseries.tsv
-_musbid_wcompcor.tsv
-_musbid_ccompcor.tsv
-_musbid_acompcor.tsv
+#### Conditions
+* Condition tools —> Import condition info from text file(s) —> CONN-legacy (single .txt or .csv file) —> select the *pre.csv file for session 1 and *post.csv for session 2
 
-Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn”
+#### Covariates (1st-level)
+* Import realignment, QC_timeseries, QC_w_comp_cor, and QC_c_comp_cor by highlighting the corresponding var on the left and searching for the following on the right:
+    * _musbid_realignment.tsv
+    * _musbid_QCtimeseries.tsv
+    * _musbid_wcompcor.tsv
+    * _musbid_ccompcor.tsv
+    * _musbid_acompcor.tsv
+* Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn”
+* Delete everything else but reaglignment, QC_c_comp_cor, QC_w_comp_cor, QC_a_comp_cor, and scrubbing_conn
 
-Delete everything else but reaglignment, QC_c_comp_cor, QC_w_comp_cor, QC_a_comp_cor, and scrubbing_conn
+#### Covariates (2nd-level)
+* Select the gMBI variable, change the newly added subjects’ values into 1 if gMBI, or 0 if HEI
+* Select the HEI variable, change the newly added subjects’ values into 0 if gMBI, or 1 if HEI
 
-Covariates (2nd-level)
-Select the gMBI variable, change the newly added subjects’ values into 1 if gMBI, or 0 if HEI
-Select the HEI variable, change the newly added subjects’ values into 0 if gMBI, or 1 if HEI
-
-Preprocessing (click on button on the bottom)
-Keep “functional Smoothing (spatial convolution with Gaussian kernel)” as the only preprocessing step
-Process functional/structural data; Process selected subjects (select your new subs)
-Distributed processing (run on Slurm computer cluster) -> Start 
-Number of jobs = num of new subs needing to be preprocessed
-Smoothing kernel: 8mm
-
-After preprocessing is done, check the new subjects’ func folder, see if “ssub-*” file has been modified
-click “Done” -> “do not overwrite”, “distributed processing (run on Slurm)”
+#### Preprocessing (click on button on the bottom)
+* Keep “functional Smoothing (spatial convolution with Gaussian kernel)” as the only preprocessing step
+* Process functional/structural data; Process selected subjects (select your new subs)
+* Distributed processing (run on Slurm computer cluster) -> Start 
+* Number of jobs = num of new subs needing to be preprocessed
+* Smoothing kernel: 8mm
+* After preprocessing is done, check the new subjects’ func folder, see if “ssub-*” file has been modified
+* click “Done” -> “do not overwrite”, “distributed processing (run on Slurm)”
 
 ### Denoising 
-check if the new subs’ distribution is centered around 0
-click “Done” → “do not overwrite”, “distributed processing (run on Slurm)”
+* check if the new subs’ distribution is centered around 0
+* click “Done” → “do not overwrite”, “distributed processing (run on Slurm)”
