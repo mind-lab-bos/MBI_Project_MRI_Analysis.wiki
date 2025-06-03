@@ -10,13 +10,13 @@
 ## Open a new MATLAB session on Discovery
 
 Paste the following to MATLAB console:
-```cd /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn
+`cd /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn`
 
-addpath('/work/mindlab/Programs/spm12')
+`addpath('/work/mindlab/Programs/spm12')`
 
-addpath('/work/mindlab/Programs/conn')
+`addpath('/work/mindlab/Programs/conn')`
 
-conn```
+`conn`
 
 ## Preparing 1st-level covariates files
 
