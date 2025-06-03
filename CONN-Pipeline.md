@@ -22,7 +22,7 @@ Paste the following to MATLAB console:
 ## Preparing 1st-level covariates files
 
 * Open /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci_conn/sep_1stlevelcov_musbid.m on MATLAB
-* Run the script; if no error, you should be able to find “sub-*_musbid_realignment.tsv”, “sub-*_musbid_QCtimeseries.tsv”, “sub-*_musbid_wcompcor.tsv”, and “sub-*_musbid_ccompcor.tsv” in each subject’s func folder
+* Run the script; if no error, you should be able to find “sub-\*_musbid_realignment.tsv”, “sub-\*_musbid_QCtimeseries.tsv”, “sub-\*_musbid_wcompcor.tsv”, and “sub-\*_musbid_ccompcor.tsv” in each subject’s func folder
 
 ## Create a “New” project in CONN
 
