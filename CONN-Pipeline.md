@@ -42,7 +42,7 @@ The session 1 structural, functional, ROI, and 1st-level covariates files should
 * Select all subjects in the leftmost window (ctrl+A)
 * Select “session 2” in the middle window
 * Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/post folder in the rightmost window
-* In “files” underneath, paste the part of the file name that is consistent across subs, click “Find”, scroll down, select all files (using ctrl/shift)
+* In “filter” underneath, paste the part of the file name that is consistent across subs, click “Find”, scroll down, select all files (using ctrl/shift)
 * Click “Import”
 
 Create a list of subs, labelled with CONN subject number, for your own reference
