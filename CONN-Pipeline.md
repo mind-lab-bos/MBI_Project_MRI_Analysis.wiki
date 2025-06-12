@@ -39,7 +39,7 @@ Save the conn_*.mat file in the /work/mindlab/Projects/GammaMBI/MRI/Analyses/mci
 * Select “import selected files” on the bottom rather than the default (copy to DERIVATIVES folder and import)
 * Click “Import” 
 
-The session 1 structural, functional, ROI, and 1st-level covariates files should have already been imported. Manually import session 2 files following these steps. **Please note that these steps apply to all of these sections: structural, functional, ROI, and 1st-level covariates.**
+Session 1 structural, functional, ROI, and 1st-level covariates files should have already been imported. Manually import session 2 files following these steps. **Please note that these steps apply to all of the following sections: structural, functional, ROI, and 1st-level covariates** (wherever I say "import" this is how you do it).
 * Select all subjects in the leftmost window (ctrl+A)
 * Select “session 2” in the middle window
 * Navigate to /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/derivatives/fmriprep/post folder in the rightmost window
