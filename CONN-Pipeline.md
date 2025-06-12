@@ -92,7 +92,7 @@ Create a list of subs, labelled with CONN subject number, for your own reference
 
 * Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn” (this is because fmriprep scrubbing threshold was too stringent and we end up scrubbing out too many scans; so we recompute using conn's scrubbing threshold)
 
-* Delete everything else but reaglignment, QC_c_comp_cor, QC_w_comp_cor, and scrubbing_conn
+* Delete everything else but realignment, QC_c_comp_cor, QC_w_comp_cor, and scrubbing_conn
 
 #### Covariates (2nd-level)
 * Click “+” to create a variable called “gMBI” and another called “HEI”
@@ -199,7 +199,7 @@ should also be automatically set
     * _musbid_ccompcor.tsv
     * _musbid_acompcor.tsv
 * Click on “— covariate tools —“ on the bottom left —> Compute new/derived first-level covariates —> Compute ‘scrubbing’: thresholded list-of-outliers covariate —> leave first 3 the same, change name of the output to “scrubbing_conn”
-* Delete everything else but reaglignment, QC_c_comp_cor, QC_w_comp_cor, QC_a_comp_cor, and scrubbing_conn
+* Delete everything else but realignment, QC_c_comp_cor, QC_w_comp_cor, QC_a_comp_cor, and scrubbing_conn
 
 #### Covariates (2nd-level)
 * Select the gMBI variable, change the newly added subjects’ values into 1 if gMBI, or 0 if HEI
