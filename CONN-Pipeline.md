@@ -4,7 +4,7 @@
 
 * Drag /Dropbox/Music_MCI/MCI_Testing_Materials/fMRI_Battery/mus-bid/*_mus-bid_biddata.txt  to /Dropbox/Music_MCI/NU_MCI_Behavioral_data/MRI_mus-bid_task if haven’t done so already
 * Copy subs’ *mus-bid_biddata.txt files into /Dropbox/Music_MCI/NU_MCI_Behavioral_data/MRI_mus-bid_task/conn/pre or /post
-* Run script: /Dropbox/Music_MCI/NU_MCI_Behavioral_data/MRI_mus-bid_task/scripts/musbid_automated_for_conn.R
+* Run script for creating onsets_conn_pre.csv and onset_conn_post.csv files: /Dropbox/Music_MCI/NU_MCI_Behavioral_data/MRI_mus-bid_task/scripts/musbid_automated_for_conn.R
 * Upload output onsets_conn_pre.csv and onset_conn_post.csv files to the mci_conn folder you are in on Discovery
 
 ## Open a new MATLAB session on Discovery
