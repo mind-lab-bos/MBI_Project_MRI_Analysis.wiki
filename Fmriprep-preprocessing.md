@@ -99,6 +99,8 @@ Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Pr
 
     python3 /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code/update_intendedfor.py
 
+  - Check the json file after running it. Make sure the end of all json file don't contain `bids:sub-xxxxx/`as prefix, here is an example of the revised version : `"IntendedFor": "ses-1/func/sub-240410Bfit_ses-1_task-rest_bold.nii.gz"`
+
 **8. run fmriprep (revise line 9, `array=0-<number of participants you want to run at a time - 1>`, if run one participant only, set `array=0`):**
 
   - For pre-intervention data (subject ID ends with 1), run (add participant ID to line 46)
