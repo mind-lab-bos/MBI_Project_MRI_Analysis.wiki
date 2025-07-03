@@ -91,7 +91,7 @@ Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Pr
 
 **6. change `wang.jinyu2` in line 29 of `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh` to your own username; revise line 5, array=0-<number of participants you want to run at a time - 1>; then run the following and wait until it completed:**
 
-    sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm.sh
+    sbatch /work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/dcm2bids_slurm_corinna.sh
 
   - Add information about the participant's ID, sex, age, and group (control, MCI, AD, etc.) to the `/work/mindlab/NUBIC/MCI_Study/dcm2bids/BIDS/participant.tsv` (enter sub-000 for `previous_label` column, Type `Tab` to create space between columns, **DO NOT** type `space`).
 
