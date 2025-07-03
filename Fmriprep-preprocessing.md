@@ -104,12 +104,12 @@ Please record which MRI files you deleted/renamed in this doc: `/work/mindlab/Pr
   - For pre-intervention data (subject ID ends with 1), run (add participant ID to line 46)
 ```   
 cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
-sbatch fmriprep_run_parallel_pre.sh
+sbatch fmriprep_run_parallel_pre_corinna.sh
 ```
   - For post-intervention data (subject ID ends with 3), run (add participant ID to line 46)
 ```
 cd /work/mindlab/Projects/GammaMBI/MRI/fmriprep_preproc/code
-sbatch fmriprep_run_parallel_post.sh
+sbatch fmriprep_run_parallel_post_corinna.sh
 ```
 
 **Note.** Do not run `fmriprep_run_parallel_pre.sh` and `fmriprep_run_parallel_post.sh` on one person at the same time, this will cause error!
